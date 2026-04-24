@@ -1,0 +1,10 @@
+# Title: PS5-GameUpdate-DNSBlock
+#
+# ===============================================================
+0.0.0.0 sgst.prod.dl.playstation.net
+0.0.0.0 gst.prod.dl.playstation.net
+0.0.0.0 gs2.ww.prod.dl.playstation.net
+0.0.0.0 a0.ww.np.dl.playstation.net
+0.0.0.0 a1.ww.np.dl.playstation.net
+0.0.0.0 a2.ww.np.dl.playstation.net
+0.0.0.0 gs-sec.ww.np.dl.playstation.net
